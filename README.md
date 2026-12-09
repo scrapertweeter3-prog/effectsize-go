@@ -81,5 +81,5 @@ go test ./...
 ## Part of the HackedSelf tool family
 
 Written for [HackedSelf](https://hackedself.com), where protocols and
-supplement claims get audited against their effect sizes instead of their
-headlines. Distributed under the MIT license.
+supplement claims get audited against their effect sizes, not their
+headline numbers. Distributed under the MIT license.
